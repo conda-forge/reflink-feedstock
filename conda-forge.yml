@@ -10,5 +10,5 @@ provider:
   osx_arm64: default
   linux_ppc64le: default
 bot:
-  inspection: hint-all
+  inspection: hint
 test: native_and_emulated
